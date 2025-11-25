@@ -1,0 +1,238 @@
+/* src/components/Layout/TopBar.css */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  min-height: 60px;
+}
+
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.back-button {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background: #5a6268;
+}
+
+.topbar-left h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+  white-space: nowrap;
+  text-transform: capitalize;
+}
+
+.topbar-center {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* Reduced gap between nav items */
+  flex: 1;
+  justify-content: center;
+  overflow-x: auto;
+  padding: 0 10px;
+}
+
+/* Hide scrollbar but keep functionality */
+.topbar-center::-webkit-scrollbar {
+  height: 4px;
+}
+
+.topbar-center::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 2px;
+}
+
+.topbar-center::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 2px;
+}
+
+.topbar-center::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.nav-button {
+  background: transparent;
+  border: 1px solid #dee2e6;
+  padding: 6px 12px; /* Reduced padding for smaller buttons */
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px; /* Slightly smaller font */
+  transition: all 0.2s;
+  color: #333;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav-button:hover {
+  background: #f8f9fa;
+  border-color: #adb5bd;
+}
+
+.nav-button.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Dropdown Styles for many items */
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.dropdown-toggle {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  min-width: 150px;
+  margin-top: 4px;
+}
+
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  background: none;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #f8f9fa;
+  transition: background-color 0.2s;
+}
+
+.dropdown-item:hover {
+  background: #f8f9fa;
+}
+
+.dropdown-item.active {
+  background: #007bff;
+  color: white;
+}
+
+.dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #333;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.logout-button {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.logout-button:hover {
+  background: #c82333;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 1024px) {
+  .topbar {
+    padding: 10px 15px;
+  }
+
+  .topbar-left h3 {
+    font-size: 1.1rem;
+  }
+
+  .nav-button {
+    padding: 5px 10px; /* Even smaller padding for tablets */
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    flex-wrap: nowrap;
+    padding: 8px 10px;
+  }
+
+  .topbar-left {
+    gap: 10px;
+  }
+
+  .back-button {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .topbar-left h3 {
+    font-size: 1rem;
+  }
+
+  .topbar-center {
+    gap: 4px; /* Even smaller gap on mobile */
+    padding: 0 5px;
+  }
+
+  .nav-button {
+    padding: 4px 8px; /* Smallest padding for mobile */
+    font-size: 11px;
+  }
+
+  .user-info span {
+    display: none;
+  }
+
+  .logout-button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}

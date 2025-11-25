@@ -1,0 +1,45 @@
+.app-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  border-left: 4px solid #3498db;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.app-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.app-card h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+}
+
+.permissions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.permission-tag {
+  background: #f8f9fa;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #666;
+}
+
+.permission-tag.full-access {
+  background: #d4edda;
+  color: #155724;
+}
+
+.click-hint {
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+}
